@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roofbreathpull93.github.io/teardown-mod-manager/sitemap.xml
